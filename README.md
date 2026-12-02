@@ -1,6 +1,6 @@
 # Nirjhar Dey
 
-Third year Computer Engineering student at McMaster University, graduating April 2028. Based in Toronto. Looking for a Winter or Summer 2027 co-op in machine learning, embedded systems or backend work.
+Third year Computer Engineering student at McMaster University, graduating April 2029. Based in Toronto. Looking for a Winter or Summer 2027 co-op in machine learning, embedded systems or backend work.
 
 LinkedIn: https://www.linkedin.com/in/nirjhar-dey-506a552a7/
 
@@ -32,7 +32,7 @@ Computer vision pipeline for an autonomous underwater vehicle, doing real time d
 
 ### Job search agent workflow (Fall 2026)
 
-An agent setup built on Claude Code that finds postings, checks each one against rules I wrote, drafts application material and keeps a running tracker. Uses LangChain, LangGraph, MCP and local models through Ollama.
+An agent setup built on Claude Code that finds postings, checks each one against rules I wrote, flags mismatches and keeps a running tracker. Uses LangChain, LangGraph, MCP and local models through Ollama.
 
 ## Skills
 
